@@ -24,8 +24,21 @@ parses structured data, and exports JSON.
 ## Installation
 
 ```bash
-git clone <repo>
+# Clone repository
+git clone https://github.com/arshad6238/invoice-ocr-parser.git
+
+# Enter project
+cd invoice-ocr-parser
+
+# Install PHP dependencies
 composer install
+
+# Create environment file
 cp .env.example .env
+
+# Generate application key
 php artisan key:generate
+
+# Run application
 php artisan serve
+
